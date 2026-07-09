@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Ludo Voice Chat",
+  "description": "Play Ludo with online friends and chat in real-time with integrated high-fidelity voice chat channels, interactive audio waveforms, and customizable emojis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
